@@ -2,40 +2,40 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Email Confirmation Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Email Confirmation Add On 1.0.2\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-07T16:49:44+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-07T20:30:22+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Email Confirmation Add On 1.0.3\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-email-confirmation\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-email-confirmation.php
+#: pmpro-email-confirmation.php:5
 msgid "Paid Memberships Pro - Email Confirmation Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-email-confirmation.php
+#: pmpro-email-confirmation.php:7
 msgid "https://www.paidmembershipspro.com/add-ons/email-confirmation-add-on/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-email-confirmation.php
+#: pmpro-email-confirmation.php:9
 msgid "Require email confirmation before certain levels are enabled for members."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-email-confirmation.php
+#: pmpro-email-confirmation.php:13
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-email-confirmation.php
+#: pmpro-email-confirmation.php:15
 msgid "https://www.paidmembershipspro.com/"
 msgstr ""
 
@@ -48,7 +48,7 @@ msgid "This email is sent to a member when a confirmation email is resent to the
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-email-confirmation-resend-confirmation.php:85
-#: pmpro-email-confirmation.php:511
+#: pmpro-email-confirmation.php:551
 msgid "Confirm Your Email Address"
 msgstr ""
 
@@ -86,93 +86,89 @@ msgstr ""
 msgid "Email Confirmation"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:14
-msgid "Save Changes"
-msgstr ""
-
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:28
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:29
 msgid "Not Required"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:31
-#: pmpro-email-confirmation.php:941
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:32
 #: pmpro-email-confirmation.php:988
+#: pmpro-email-confirmation.php:1035
 msgid "Confirmed"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:34
-#: pmpro-email-confirmation.php:943
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:35
 #: pmpro-email-confirmation.php:990
+#: pmpro-email-confirmation.php:1037
 msgid "Pending"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:58
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:59
 msgid "Status"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:68
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:69
 msgid "Email Address"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:77
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:78
 msgid "Levels Requiring Confirmation"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:91
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:92
 msgid "Levels Not Requiring Confirmation"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:105
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:106
 msgid "Actions"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:109
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:110
 msgid "Validate Now"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:110
-#: pmpro-email-confirmation.php:425
-#: pmpro-email-confirmation.php:584
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:111
+#: pmpro-email-confirmation.php:465
+#: pmpro-email-confirmation.php:624
 msgid "Resend Confirmation Email"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:112
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:113
 msgid "Require Re-confirmation"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:114
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:115
 msgid "Send Confirmation Email"
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:119
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:120
 msgid "Validate Now: Mark this user as confirmed without requiring them to click the confirmation link."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:121
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:122
 msgid "Resend Confirmation Email: Send a new confirmation email to the user."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:123
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:124
 msgid "Require Re-confirmation: Generate a new confirmation key and require the user to confirm their email again."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:125
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:126
 msgid "Send Confirmation Email: Generate a confirmation key and send the confirmation email to the user."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:153
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:154
 msgid "User has been validated."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:159
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:160
 msgid "Confirmation email has been resent."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:166
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:167
 msgid "A new confirmation key has been generated and the confirmation email has been sent."
 msgstr ""
 
-#: includes/class-pmpro-member-edit-panel-email-confirmation.php:173
+#: includes/class-pmpro-member-edit-panel-email-confirmation.php:174
 msgid "Confirmation email has been sent."
 msgstr ""
 
@@ -201,83 +197,83 @@ msgstr ""
 msgid "Check this to require email validation when a user updates their email address"
 msgstr ""
 
-#: pmpro-email-confirmation.php:328
-#: pmpro-email-confirmation.php:502
-#: pmpro-email-confirmation.php:866
+#: pmpro-email-confirmation.php:367
+#: pmpro-email-confirmation.php:542
+#: pmpro-email-confirmation.php:913
 msgid "IMPORTANT! You must follow this link to confirm your email address before your membership is fully activated"
 msgstr ""
 
-#: pmpro-email-confirmation.php:329
+#: pmpro-email-confirmation.php:368
 msgid "Your membership account is now active"
 msgstr ""
 
-#: pmpro-email-confirmation.php:379
+#: pmpro-email-confirmation.php:419
 msgid "will be activated as soon as you confirm your email address"
 msgstr ""
 
-#: pmpro-email-confirmation.php:379
-#: pmpro-email-confirmation.php:729
+#: pmpro-email-confirmation.php:419
+#: pmpro-email-confirmation.php:776
 #, php-format
 msgid "Important! You must click on the confirmation URL sent to %s before you gain full access to your membership"
 msgstr ""
 
-#: pmpro-email-confirmation.php:526
+#: pmpro-email-confirmation.php:566
 msgid "A confirmation email has been sent to"
 msgstr ""
 
-#: pmpro-email-confirmation.php:579
+#: pmpro-email-confirmation.php:619
 msgid "Validate User"
 msgstr ""
 
-#: pmpro-email-confirmation.php:588
+#: pmpro-email-confirmation.php:628
 msgid "Validated"
 msgstr ""
 
-#: pmpro-email-confirmation.php:614
+#: pmpro-email-confirmation.php:654
 msgid "Could not validate user. User not found."
 msgstr ""
 
-#: pmpro-email-confirmation.php:627
+#: pmpro-email-confirmation.php:667
 msgid "You do not have permission to validate users."
 msgstr ""
 
-#: pmpro-email-confirmation.php:636
+#: pmpro-email-confirmation.php:683
 msgid "has been validated."
 msgstr ""
 
-#: pmpro-email-confirmation.php:699
+#: pmpro-email-confirmation.php:746
 msgid "Email Confirmation Required"
 msgstr ""
 
-#: pmpro-email-confirmation.php:729
+#: pmpro-email-confirmation.php:776
 msgid "Your membership will be activated as soon as you confirm your email address"
 msgstr ""
 
-#: pmpro-email-confirmation.php:821
+#: pmpro-email-confirmation.php:868
 msgid "Please confirm your email address for"
 msgstr ""
 
-#: pmpro-email-confirmation.php:822
+#: pmpro-email-confirmation.php:869
 msgid "Resend Email Confirmation"
 msgstr ""
 
-#: pmpro-email-confirmation.php:915
-#: pmpro-email-confirmation.php:961
+#: pmpro-email-confirmation.php:962
+#: pmpro-email-confirmation.php:1008
 msgid "Email Confirmed"
 msgstr ""
 
-#: pmpro-email-confirmation.php:1006
+#: pmpro-email-confirmation.php:1053
 msgid "View Documentation"
 msgstr ""
 
-#: pmpro-email-confirmation.php:1006
+#: pmpro-email-confirmation.php:1053
 msgid "Docs"
 msgstr ""
 
-#: pmpro-email-confirmation.php:1007
+#: pmpro-email-confirmation.php:1054
 msgid "Visit Customer Support Forum"
 msgstr ""
 
-#: pmpro-email-confirmation.php:1007
+#: pmpro-email-confirmation.php:1054
 msgid "Support"
 msgstr ""
