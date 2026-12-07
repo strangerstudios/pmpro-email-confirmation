@@ -276,6 +276,7 @@ function pmproec_pmpro_has_membership_level( $haslevel, $user_id, $levels ) {
 		}
 
 		// Let PMPro pages such as checkout and billing see the real levels, like the Approvals Add On does.
+		// Any-level checks (including a bare [membership] shortcode) always pass on these pages, except directory and profile.
 		$allowed_pages = array_filter( (array) $pmpro_pages );
 		unset( $allowed_pages['directory'], $allowed_pages['profile'] );
 		if ( ! empty( $allowed_pages ) && is_page( $allowed_pages ) ) {
