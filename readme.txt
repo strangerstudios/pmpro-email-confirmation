@@ -4,7 +4,7 @@ Contributors: strangerstudios, messica
 Tags: pmpro, paid memberships pro, email, confirmation, validate, validation, confirm, customize, member, membership, subscription, addon
 Requires at least: 3.5
 Tested up to: 7.1
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 
 
 == Description ==
@@ -26,6 +26,14 @@ Please post it in the GitHub issue tracker here: https://github.com/strangerstud
 Please visit our premium support site at https://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 1.0.3 - 2026-12-07 =
+* SECURITY: Marked the email confirmation key user meta as protected so tools that list or edit user meta skip it. #73 (@dparker1005)
+* ENHANCEMENT: The Validate User link on the Users and Members lists now fires the `pmproec_after_validate_user` action. #70 (@dparker1005)
+* BUG FIX: Fixed an issue where the [membership] shortcode with no levels showed member content to members who had not confirmed their email address. #68 (@dparker1005)
+* BUG FIX: Fixed an issue where the member's email confirmation link was added to admin checkout emails. #69 (@dparker1005)
+* BUG FIX: Fixed an issue where `{{ validation_link }}` was not replaced in checkout email templates. #71 (@dparker1005)
+* BUG FIX: Removed the Save Changes button from the Email Confirmation panel on the Edit Member screen, since the panel has nothing to save. #72 (@dparker1005)
+
 = 1.0.2 - 2026-10-07 =
 * BUG FIX: Fixed an issue where email confirmation links could fail to validate if another plugin filters `random_password`. #67 (@dparker1005)
 
