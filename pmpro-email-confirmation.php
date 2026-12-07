@@ -189,7 +189,7 @@ function pmproec_getValidationKey( $user_id ) {
 /**
  * Mark the email confirmation key user meta as protected.
  *
- * WordPress, PMPro and other plugins check this before showing or editing a user's meta.
+ * WordPress and other plugins check this before showing or editing a user's meta.
  *
  * @since TBD
  *
