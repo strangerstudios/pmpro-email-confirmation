@@ -275,6 +275,13 @@ function pmproec_pmpro_has_membership_level( $haslevel, $user_id, $levels ) {
 			return $haslevel;
 		}
 
+		// Let PMPro pages such as checkout and billing see the real levels, like the Approvals Add On does.
+		$allowed_pages = array_filter( (array) $pmpro_pages );
+		unset( $allowed_pages['directory'], $allowed_pages['profile'] );
+		if ( ! empty( $allowed_pages ) && is_page( $allowed_pages ) ) {
+			return $haslevel;
+		}
+
 		$levels = wp_list_pluck( pmpro_getMembershipLevelsForUser( $user_id ), 'id' );
 	}
 
