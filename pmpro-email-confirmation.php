@@ -187,6 +187,26 @@ function pmproec_getValidationKey( $user_id ) {
 }
 
 /**
+ * Mark the email confirmation key user meta as protected.
+ *
+ * WordPress and other plugins check this before showing or editing a user's meta.
+ *
+ * @since TBD
+ *
+ * @param bool   $protected Whether the meta key is protected.
+ * @param string $meta_key  The meta key.
+ * @param string $meta_type The type of object the meta is for, such as post or user.
+ * @return bool
+ */
+function pmproec_is_protected_meta( $protected, $meta_key, $meta_type ) {
+	if ( 'user' === $meta_type && 'pmpro_email_confirmation_key' === $meta_key ) {
+		return true;
+	}
+	return $protected;
+}
+add_filter( 'is_protected_meta', 'pmproec_is_protected_meta', 10, 3 );
+
+/**
  * Generate a validation key after checkout if the level requires email confirmation.
  * @param int $user_id The user ID of the user that just signed up for a membership.
  */
