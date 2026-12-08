@@ -414,6 +414,11 @@ function pmproec_pmpro_email_body( $body, $email ) {
 		return $body;
 	}
 
+	// Look for the link that pmproec_pmpro_email_data() added, in case the link built here is different.
+	if ( ! empty( $email->data['validation_link'] ) ) {
+		$url = $email->data['validation_link'];
+	}
+
 	// PMPro has already filled in the link if the template used a validation_link variable.
 	if ( false !== strpos( $body, $url ) ) {
 		return $body;
