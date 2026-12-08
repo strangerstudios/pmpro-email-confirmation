@@ -340,38 +340,94 @@ function pmproec_pmpro_has_membership_level( $haslevel, $user_id, $levels ) {
 add_action( 'pmpro_has_membership_level', 'pmproec_pmpro_has_membership_level', 10, 3 );
 
 /**
- * Add a validation link to the confirmation email sent by Paid Memberships Pro.
+ * Get the validation link for a checkout email, if the email needs one.
+ *
+ * Only checkout emails sent to a member who still has to confirm their email address
+ * for a level that requires it get a link. Admin copies are skipped by their "_admin"
+ * slug suffix.
+ *
+ * @since TBD
+ *
+ * @param array  $data     The email data.
+ * @param string $template The email template slug.
+ * @return string|false The validation link, or false if the email should not have one.
+ */
+function pmproec_get_checkout_email_validation_link( $data, $template ) {
+	if ( empty( $data['membership_id'] ) || empty( $data['user_login'] ) || ! pmproec_isEmailConfirmationLevel( $data['membership_id'] ) || strpos( $template, 'checkout' ) === false || '_admin' === substr( $template, -6 ) ) {
+		return false;
+	}
+
+	$user = get_user_by( 'login', $data['user_login'] );
+	if ( empty( $user ) ) {
+		return false;
+	}
+
+	//need validation?
+	$validated = $user->pmpro_email_confirmation_key;
+	if ( 'validated' === $validated ) {
+		return false;
+	}
+
+	$url = home_url( "?ui=" . $user->ID . "&validate=" . rawurlencode( $validated ) );
+
+	//add a filter to allow users to add extra arguments to the validation URL.
+	$pmpro_extra_query_args = apply_filters( 'pmproec_extra_query_args', array() );
+
+	//update validation URL to include additional query args.
+	return add_query_arg( $pmpro_extra_query_args, $url );
+}
+
+/**
+ * Add the validation link to the data for checkout emails.
+ *
+ * This lets PMPro fill in !!validation_link!! and {{ validation_link }} itself, whenever
+ * it processes variables. PMPro 3.9.4+ processes Liquid syntax before the pmpro_email_body
+ * filter runs, so the link can't be filled in there.
+ *
+ * @since TBD
+ *
+ * @param array      $data  The email data.
+ * @param PMProEmail $email The email being sent.
+ * @return array
+ */
+function pmproec_pmpro_email_data( $data, $email ) {
+	if ( ! is_array( $data ) || empty( $email->template ) ) {
+		return $data;
+	}
+
+	$url = pmproec_get_checkout_email_validation_link( $data, $email->template );
+	if ( ! empty( $url ) ) {
+		$data['validation_link'] = $url;
+	}
+
+	return $data;
+}
+add_filter( 'pmpro_email_data', 'pmproec_pmpro_email_data', 10, 2 );
+
+/**
+ * Make sure the confirmation email sent by Paid Memberships Pro has a validation link.
  * Reference: https://www.paidmembershipspro.com/hook/pmpro_email_body/
  */
 function pmproec_pmpro_email_body( $body, $email ) {
-	//must be a confirmation email and checkout template sent to the member (admin copies are skipped by their "_admin" slug suffix)
-	if ( ! empty( $email->data['membership_id'] ) && pmproec_isEmailConfirmationLevel( $email->data['membership_id'] ) && strpos( $email->template, "checkout" ) !== false && '_admin' !== substr( $email->template, -6 ) ) {
-		//get user
-		$user = get_user_by("login", $email->data['user_login']);
-
-		$validated = $user->pmpro_email_confirmation_key;
-
-		$url = home_url( "?ui=" . $user->ID . "&validate=" . rawurlencode( $validated ) );
-
-		//add a filter to allow users to add extra arguments to the validation URL.
-		$pmpro_extra_query_args = apply_filters( 'pmproec_extra_query_args', array() );
-
-		//update validation URL to include additional query args.
-		$url = ( add_query_arg( $pmpro_extra_query_args, $url ) );
-
-		//need validation?
-		if ( empty( $validated ) || $validated != "validated" ) {
-			//use validation_link substitute? Supports both !!validation_link!! and Liquid {{ validation_link }}.
-			$validation_link_pattern = '/!!validation_link!!|\{\{\s*validation_link\s*\}\}/i';
-			if ( ! preg_match( $validation_link_pattern, $body ) ) {
-				$body = "<p><strong>" . esc_html__("IMPORTANT! You must follow this link to confirm your email address before your membership is fully activated", "pmpro-email-confirmation") . ":<br /><a href='" . esc_url( $url ) . "'>" . esc_url( $url ) . "</a></strong></p><hr />" . $body;
-				$body = str_replace( esc_html__('Your membership account is now active', 'pmpro-email-confirmation') . '.', "", $body );
-			} else {
-				$body = preg_replace_callback( $validation_link_pattern, function() use ( $url ) { return $url; }, $body );
-			}
-		}
+	$url = pmproec_get_checkout_email_validation_link( $email->data, $email->template );
+	if ( empty( $url ) ) {
+		return $body;
 	}
-	
+
+	// PMPro has already filled in the link if the template used a validation_link variable.
+	if ( false !== strpos( $body, $url ) ) {
+		return $body;
+	}
+
+	// Fill in a variable PMPro has not processed yet. Otherwise, add the link to the top of the email.
+	$validation_link_pattern = '/!!validation_link!!|\{\{\s*validation_link\s*\}\}/i';
+	if ( ! preg_match( $validation_link_pattern, $body ) ) {
+		$body = "<p><strong>" . esc_html__("IMPORTANT! You must follow this link to confirm your email address before your membership is fully activated", "pmpro-email-confirmation") . ":<br /><a href='" . esc_url( $url ) . "'>" . esc_url( $url ) . "</a></strong></p><hr />" . $body;
+		$body = str_replace( esc_html__('Your membership account is now active', 'pmpro-email-confirmation') . '.', "", $body );
+	} else {
+		$body = preg_replace_callback( $validation_link_pattern, function() use ( $url ) { return $url; }, $body );
+	}
+
 	return $body;
 }
 add_filter( "pmpro_email_body", "pmproec_pmpro_email_body", 10, 2 );
