@@ -3,7 +3,7 @@
  * Plugin Name: Paid Memberships Pro - Email Confirmation Add On
  * Plugin URI: https://www.paidmembershipspro.com/add-ons/email-confirmation-add-on/
  * Description: Require email confirmation before certain levels are enabled for members.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: Paid Memberships Pro
  * Author URI: https://www.paidmembershipspro.com/
  * Text Domain: pmpro-email-confirmation
@@ -346,7 +346,7 @@ add_action( 'pmpro_has_membership_level', 'pmproec_pmpro_has_membership_level', 
  * for a level that requires it get a link. Admin copies are skipped by their "_admin"
  * slug suffix.
  *
- * @since TBD
+ * @since 1.0.4
  *
  * @param array  $data     The email data.
  * @param string $template The email template slug.
@@ -384,7 +384,7 @@ function pmproec_get_checkout_email_validation_link( $data, $template ) {
  * it processes variables. PMPro 3.9.4+ processes Liquid syntax before the pmpro_email_body
  * filter runs, so the link can't be filled in there.
  *
- * @since TBD
+ * @since 1.0.4
  *
  * @param array      $data  The email data.
  * @param PMProEmail $email The email being sent.

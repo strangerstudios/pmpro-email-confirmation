@@ -4,7 +4,7 @@ Contributors: strangerstudios, messica
 Tags: pmpro, paid memberships pro, email, confirmation, validate, validation, confirm, customize, member, membership, subscription, addon
 Requires at least: 3.5
 Tested up to: 7.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 
 
 == Description ==
@@ -26,6 +26,9 @@ Please post it in the GitHub issue tracker here: https://github.com/strangerstud
 Please visit our premium support site at https://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 1.0.4 - 2026-12-08 =
+* BUG FIX: Fixed an issue where `{{ validation_link }}` was blank in checkout emails on PMPro 3.9.4 and later. The link can now also be used in the email subject, header and footer. #74 (@dparker1005)
+
 = 1.0.3 - 2026-12-07 =
 * SECURITY: Marked the email confirmation key user meta as protected so tools that list or edit user meta skip it. #73 (@dparker1005)
 * ENHANCEMENT: The Validate User link on the Users and Members lists now fires the `pmproec_after_validate_user` action. #70 (@dparker1005)
