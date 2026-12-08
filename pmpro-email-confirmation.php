@@ -949,10 +949,10 @@ function pmproec_add_email_template( $templates, $page_name, $type = 'emails', $
  * member would receive an email with no way to confirm. Prepend the link in
  * that case.
  *
- * This filter runs after PMPro has substituted !!variable!! placeholders but
- * before it renders liquid syntax, so a legacy body already contains the URL
- * while a liquid body still contains {{ validation_link }}. Both checks are
- * required.
+ * This filter runs after PMPro has substituted !!variable!! placeholders, so a
+ * legacy body already contains the URL. PMPro 3.9.4+ also renders liquid syntax
+ * before this filter, but older versions render it later, so a liquid body may
+ * still contain {{ validation_link }}. Both checks are required.
  *
  * @since 1.0
  *
