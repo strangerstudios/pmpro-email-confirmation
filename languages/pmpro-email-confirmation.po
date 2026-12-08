@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-07T20:30:22+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Email Confirmation Add On 1.0.3\n"
+"POT-Creation-Date: 2026-12-08T15:36:53+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Email Confirmation Add On 1.0.4\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-email-confirmation\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -86,6 +86,8 @@ msgstr ""
 #: pmpro-email-confirmation.php:367
 #: pmpro-email-confirmation.php:542
 #: pmpro-email-confirmation.php:913
+#: pmpro-email-confirmation.php:603
+#: pmpro-email-confirmation.php:974
 msgid "IMPORTANT! You must follow this link to confirm your email address before your membership is fully activated"
 msgstr ""
 
@@ -94,6 +96,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:330
 #: pmpro-email-confirmation.php:329
 #: pmpro-email-confirmation.php:368
+#: pmpro-email-confirmation.php:431
 msgid "Your membership account is now active"
 msgstr ""
 
@@ -102,6 +105,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:378
 #: pmpro-email-confirmation.php:379
 #: pmpro-email-confirmation.php:419
+#: pmpro-email-confirmation.php:480
 msgid "will be activated as soon as you confirm your email address"
 msgstr ""
 
@@ -116,6 +120,8 @@ msgstr ""
 #: pmpro-email-confirmation.php:729
 #: pmpro-email-confirmation.php:419
 #: pmpro-email-confirmation.php:776
+#: pmpro-email-confirmation.php:480
+#: pmpro-email-confirmation.php:837
 #, php-format
 msgid "Important! You must click on the confirmation URL sent to %s before you gain full access to your membership"
 msgstr ""
@@ -132,6 +138,8 @@ msgstr ""
 #: pmpro-email-confirmation.php:584
 #: pmpro-email-confirmation.php:465
 #: pmpro-email-confirmation.php:624
+#: pmpro-email-confirmation.php:526
+#: pmpro-email-confirmation.php:685
 #: includes/class-pmpro-member-edit-panel-email-confirmation.php:110
 #: includes/class-pmpro-member-edit-panel-email-confirmation.php:111
 msgid "Resend Confirmation Email"
@@ -143,6 +151,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:510
 #: pmpro-email-confirmation.php:511
 #: pmpro-email-confirmation.php:551
+#: pmpro-email-confirmation.php:612
 #: classes/email-templates/class-pmpro-email-template-pmpro-email-confirmation-resend-confirmation.php:80
 #: classes/email-templates/class-pmpro-email-template-pmpro-email-confirmation-resend-confirmation.php:85
 msgid "Confirm Your Email Address"
@@ -154,6 +163,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:525
 #: pmpro-email-confirmation.php:526
 #: pmpro-email-confirmation.php:566
+#: pmpro-email-confirmation.php:627
 msgid "A confirmation email has been sent to"
 msgstr ""
 
@@ -163,6 +173,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:576
 #: pmpro-email-confirmation.php:579
 #: pmpro-email-confirmation.php:619
+#: pmpro-email-confirmation.php:680
 msgid "Validate User"
 msgstr ""
 
@@ -178,6 +189,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:624
 #: pmpro-email-confirmation.php:627
 #: pmpro-email-confirmation.php:667
+#: pmpro-email-confirmation.php:728
 msgid "You do not have permission to validate users."
 msgstr ""
 
@@ -187,6 +199,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:633
 #: pmpro-email-confirmation.php:636
 #: pmpro-email-confirmation.php:683
+#: pmpro-email-confirmation.php:744
 msgid "has been validated."
 msgstr ""
 
@@ -196,6 +209,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:726
 #: pmpro-email-confirmation.php:729
 #: pmpro-email-confirmation.php:776
+#: pmpro-email-confirmation.php:837
 msgid "Your membership will be activated as soon as you confirm your email address"
 msgstr ""
 
@@ -205,6 +219,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:818
 #: pmpro-email-confirmation.php:821
 #: pmpro-email-confirmation.php:868
+#: pmpro-email-confirmation.php:929
 msgid "Please confirm your email address for"
 msgstr ""
 
@@ -214,6 +229,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:819
 #: pmpro-email-confirmation.php:822
 #: pmpro-email-confirmation.php:869
+#: pmpro-email-confirmation.php:930
 msgid "Resend Email Confirmation"
 msgstr ""
 
@@ -223,6 +239,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:1003
 #: pmpro-email-confirmation.php:1006
 #: pmpro-email-confirmation.php:1053
+#: pmpro-email-confirmation.php:1114
 msgid "View Documentation"
 msgstr ""
 
@@ -232,6 +249,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:1003
 #: pmpro-email-confirmation.php:1006
 #: pmpro-email-confirmation.php:1053
+#: pmpro-email-confirmation.php:1114
 msgid "Docs"
 msgstr ""
 
@@ -241,6 +259,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:1004
 #: pmpro-email-confirmation.php:1007
 #: pmpro-email-confirmation.php:1054
+#: pmpro-email-confirmation.php:1115
 msgid "Visit Customer Support Forum"
 msgstr ""
 
@@ -250,6 +269,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:1004
 #: pmpro-email-confirmation.php:1007
 #: pmpro-email-confirmation.php:1054
+#: pmpro-email-confirmation.php:1115
 msgid "Support"
 msgstr ""
 
@@ -258,6 +278,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:696
 #: pmpro-email-confirmation.php:699
 #: pmpro-email-confirmation.php:746
+#: pmpro-email-confirmation.php:807
 msgid "Email Confirmation Required"
 msgstr ""
 
@@ -344,6 +365,8 @@ msgstr ""
 #: pmpro-email-confirmation.php:941
 #: pmpro-email-confirmation.php:988
 #: pmpro-email-confirmation.php:1035
+#: pmpro-email-confirmation.php:1049
+#: pmpro-email-confirmation.php:1096
 msgid "Confirmed"
 msgstr ""
 
@@ -354,6 +377,8 @@ msgstr ""
 #: pmpro-email-confirmation.php:943
 #: pmpro-email-confirmation.php:990
 #: pmpro-email-confirmation.php:1037
+#: pmpro-email-confirmation.php:1051
+#: pmpro-email-confirmation.php:1098
 msgid "Pending"
 msgstr ""
 
@@ -444,12 +469,14 @@ msgstr ""
 #: pmpro-email-confirmation.php:585
 #: pmpro-email-confirmation.php:588
 #: pmpro-email-confirmation.php:628
+#: pmpro-email-confirmation.php:689
 msgid "Validated"
 msgstr ""
 
 #: pmpro-email-confirmation.php:611
 #: pmpro-email-confirmation.php:614
 #: pmpro-email-confirmation.php:654
+#: pmpro-email-confirmation.php:715
 msgid "Could not validate user. User not found."
 msgstr ""
 
@@ -459,5 +486,7 @@ msgstr ""
 #: pmpro-email-confirmation.php:961
 #: pmpro-email-confirmation.php:962
 #: pmpro-email-confirmation.php:1008
+#: pmpro-email-confirmation.php:1023
+#: pmpro-email-confirmation.php:1069
 msgid "Email Confirmed"
 msgstr ""
