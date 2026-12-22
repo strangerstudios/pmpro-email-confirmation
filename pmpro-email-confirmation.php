@@ -321,6 +321,14 @@ function pmproec_pmpro_has_membership_level( $haslevel, $user_id, $levels ) {
 	//let's check if one of the required levels requires validation
 	$user_membership_levels = pmpro_getMembershipLevelsForUser($user_id);
 	foreach( $levels as $level_id ) {
+		// Levels can be checked by name, so convert names to level IDs.
+		if ( ! is_numeric( $level_id ) ) {
+			$level_obj = pmpro_getLevel( $level_id );
+			if ( ! empty( $level_obj ) ) {
+				$level_id = $level_obj->id;
+			}
+		}
+
 		foreach( $user_membership_levels as $user_membership_level ) {
 			if( $level_id == $user_membership_level->id ) {
 				if ( ! pmproec_isEmailConfirmationLevel( $level_id ) ) {
